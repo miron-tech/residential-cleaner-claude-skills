@@ -384,11 +384,9 @@ Deliver coaching as:
 
 ---
 
-## WITH CRM CONNECT
+## WITH A CRM
 
-> This skill works standalone — paste a conversation and get coaching. But if you're running CyclSales, unsold quotes surface automatically at Day 3, Day 5, and Day 10 — with the follow-up message pre-drafted. No quotes fall through the cracks.
->
-> See `crm-connect-SKILL.md` to set up the bridge.
+This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
 
 ---
 
@@ -415,5 +413,5 @@ Before delivering, verify:
 | Can't read actual text thread (only what owner pastes) | Ask owner to paste full thread, not summary |
 | Can't track if customer opened texts/emails | Ask owner if they have read receipts |
 | Doesn't know competitor pricing specifics | Coach owner to ask: "What are the other quotes?" — to differentiate, not match |
-| Recurring conversion tracking is manual | CRM Connect automates this |
-| Can't automate the follow-up cadence | CRM Connect handles timing. Without it, owner sets phone reminders. |
+| Recurring conversion tracking is manual | Owner tracks it in a CRM or spreadsheet |
+| Can't automate the follow-up cadence | Owner sets phone reminders. |

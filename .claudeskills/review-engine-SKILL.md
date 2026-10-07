@@ -417,7 +417,6 @@ Focus: ask right after peak satisfaction moments. First cleans and deep cleans g
 ---
 
 ### HANDOFF SUMMARY
-- **For CRM Connect:** Log review request sent, track response, update customer record
 - **For Sales Coach:** Jessica is now referenceable. "Your neighbor Jessica just started with us" is powerful for nearby leads.
 
 ---
@@ -435,11 +434,9 @@ Deliver review automation as:
 
 ---
 
-## WITH CRM CONNECT
+## WITH A CRM
 
-> This skill works standalone — give it the clean details and get review requests ready to send. But if you're running CyclSales, review requests fire automatically when a clean is marked complete. Personalized messages send at the right time, follow-ups trigger on schedule, and review velocity tracks in your dashboard — zero effort.
->
-> See `crm-connect-SKILL.md` to set up the bridge.
+This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
 
 ---
 
@@ -463,7 +460,7 @@ Before delivering, verify:
 
 | Limitation | Workaround |
 |-----------|------------|
-| Can't track if review was posted | Owner checks Google manually. CRM Connect can track. |
+| Can't track if review was posted | Owner checks Google manually. |
 | Can't post Nextdoor recommendations for the customer | Customer must post themselves. Provide suggested text. |
 | Google Place ID setup is one-time | Provide instructions. Takes 2 minutes. |
 | Yelp, Facebook reviews not covered | Google + Nextdoor cover 90%+ of cleaning lead discovery. Same principles apply elsewhere. |

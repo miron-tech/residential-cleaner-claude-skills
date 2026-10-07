@@ -29,7 +29,7 @@ description: "Weekly pipeline review — rank all open quotes and active leads b
 ## WHAT THIS SKILL DOES NOT DO
 
 - Does not manage your pipeline for you (you update the data)
-- Does not pull data from your CRM automatically (unless CRM Connect is configured)
+- Does not pull data from your CRM automatically (you paste or describe your pipeline)
 - Does not guarantee which leads will book — it's a prioritization framework
 
 ---
@@ -346,11 +346,9 @@ Deliver pipeline analysis as:
 
 ---
 
-## WITH CRM CONNECT
+## WITH A CRM
 
-> This skill works standalone — paste your pipeline and get a ranked action plan. But if you're running CyclSales, your pipeline loads automatically. Just say "stack my jobs" and it reads live data — no typing.
->
-> See `crm-connect-SKILL.md` to set up the bridge.
+This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
 
 ---
 
@@ -375,8 +373,8 @@ Before delivering, verify:
 
 | Limitation | Workaround |
 |-----------|------------|
-| Can't auto-pull pipeline from CRM | User provides leads manually, or use CRM Connect |
+| Can't auto-pull pipeline from CRM | User provides leads manually |
 | Seasonal context requires Perplexity | Without it, use general knowledge (spring = deep clean season, holidays = spike) |
 | Close probability is estimated | Based on customer type patterns, not individual prediction |
 | Schedule assumes weekday follow-up | Adjust if owner says otherwise (many cleaning companies book/follow-up on weekends) |
-| Can't track if follow-ups were actually sent | Owner confirms. CRM Connect tracks this. |
+| Can't track if follow-ups were actually sent | Owner confirms. |

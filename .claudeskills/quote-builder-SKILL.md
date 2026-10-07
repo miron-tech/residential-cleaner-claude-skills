@@ -429,11 +429,9 @@ Deliver quotes as:
 
 ---
 
-## WITH CRM CONNECT
+## WITH A CRM
 
-> This skill works standalone — give it a property and service type, get back a complete 3-tier quote. But if you're running CyclSales, the quote saves directly to the contact record with all three tiers and add-ons attached. When the customer texts back, your whole team sees what was quoted.
->
-> See `crm-connect-SKILL.md` to set up the bridge.
+This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
 
 ---
 

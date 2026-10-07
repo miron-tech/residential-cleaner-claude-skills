@@ -1,6 +1,6 @@
-# 6 AI Skills That Run Your Residential Cleaning Sales Operation
+# 5 AI Skills That Run Your Residential Cleaning Sales Operation
 
-Built by [CyclSales](https://cyclsales.com) — AI-powered CRM for home service businesses.
+Built by [RankGrid](https://rankgrid.ai), a local SEO agency for contractors and home service businesses.
 
 These aren't templates. They're AI skills that plug into Claude Code and do real work — research leads in 60 seconds, build 3-tier quotes with recurring pricing, coach your follow-up, rank your pipeline, and automate review collection across Google and Nextdoor.
 
@@ -23,11 +23,6 @@ Give Claude your open quotes — 5 or 50 — and it ranks them using the CLEAN s
 ### 5. Review Engine
 After every clean, generates a personalized review request timed by clean type (first clean = 2-4 hours after, recurring = same evening, move-out = immediately). Includes a direct Google review link, 3-touch follow-up sequence, Nextdoor recommendation strategy (separate from Google), and referral ask paired with every review moment. Plus keyword-rich response templates that boost your Google ranking. Target: 200+ reviews at 4.8+ stars.
 
-### 6. CRM Connect 🔒 CyclSales Clients Only
-Ties everything together. Lead Recon saves contacts. Quote Builder pushes quotes to pipeline. Sales Coach triggers follow-ups. Job Stacker reads pipeline live. Review Engine fires on clean completion.
-
-**This skill is available exclusively to CyclSales clients.** [Learn more at cyclsales.com](https://cyclsales.com)
-
 ---
 
 ## The Skill Chain
@@ -44,8 +39,6 @@ Sales Coach → Follow-up on unsold quotes (7-touch cadence)
 Job Stacker → Weekly pipeline priority (who to follow up first)
     ↓
 Review Engine → 5-star review + Nextdoor post + referral ask
-    ↓
-CRM Connect → Everything flows into your CRM automatically (CyclSales clients only)
 ```
 
 ---
@@ -67,7 +60,14 @@ cp residential-cleaner-claude-skills/CLAUDE.md your-project/CLAUDE.md
 
 These skills work best when Claude can look up property data and market information on its own. Without these connections, the skills still work — Claude will just ask you to provide the data manually.
 
-Add these to your Claude Code settings file (`.mcp.json` in your project folder or `~/.claude/mcp.json` for global access).
+The fastest way is to add them once for every project with `claude mcp add --scope user` (saved to your user config in `~/.claude.json`). Replace the keys with yours:
+
+```bash
+claude mcp add --scope user perplexity -e PERPLEXITY_API_KEY=your-key-here -- npx -y @perplexity-ai/mcp-server
+claude mcp add --scope user firecrawl -e FIRECRAWL_API_KEY=your-key-here -- npx -y firecrawl-mcp
+```
+
+Or, to use them in one project only, put them in a `.mcp.json` file in your project folder (both servers go under the same `mcpServers` block). Restart Claude Code after either option, then type `/mcp` to check they're connected.
 
 **Perplexity** — powers property research, market rate lookups, and competitor analysis:
 ```json
@@ -101,22 +101,7 @@ Get your API key at [perplexity.ai/settings/api](https://www.perplexity.ai/setti
 ```
 Get your API key at [firecrawl.dev](https://www.firecrawl.dev/)
 
-**CRM Connection** — connects Claude directly to your CyclSales CRM:
-```json
-{
-  "mcpServers": {
-    "gohighlevel": {
-      "type": "url",
-      "url": "https://services.leadconnectorhq.com/mcp/",
-      "headers": {
-        "Authorization": "Bearer YOUR_PRIVATE_INTEGRATION_TOKEN",
-        "Version": "2021-07-28"
-      }
-    }
-  }
-}
-```
-To get your token: CyclSales → Settings → Integrations → Private Integrations → Create New → Select scopes (contacts, conversations, opportunities, calendars) → Copy the token.
+Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
 
 ### Step 4: Start using
 Open Claude Code in your project folder. The skills are ready — just tell Claude what you need.
@@ -140,9 +125,6 @@ Open Claude Code in your project folder. The skills are ready — just tell Clau
 **Review request:**
 > "Just finished the first deep clean for Jessica at 2814 Autumn Ave. She texted 'OMG my house has never looked this good.' Generate a review request."
 
-**CRM integration:**
-> "Save this lead to my CRM." / "Push this quote to pipeline." / "Show my pipeline." / "Stack my jobs." / "Send that review request."
-
 ---
 
 ## What Makes These Different
@@ -154,7 +136,6 @@ Open Claude Code in your project folder. The skills are ready — just tell Clau
 | Send one quote and forget to follow up | Claude gives you a 7-touch follow-up plan with exact messages and timing for each customer type |
 | Look at your pipeline and guess who to call | Claude scores every lead and builds a day-by-day action plan |
 | Remember to ask for reviews sometimes | Claude generates review request + Nextdoor ask + referral ask, timed to the clean type |
-| Copy-paste into your CRM | Claude reads from and writes to your CRM directly |
 
 ---
 
@@ -187,25 +168,10 @@ Open Claude Code in your project folder. The skills are ready — just tell Clau
 
 ---
 
-## Want This Running on Autopilot?
-
-These skills are powerful inside Claude Code. But if you want lead research triggering automatically when a call comes in, follow-up sequences running while you sleep, review requests firing when you mark a clean complete, and your pipeline updating itself — that's what [CyclSales](https://cyclsales.com) does.
-
-- AI follow-up that runs 24/7 — SMS, email, and voice
-- Pipeline with scoring and automatic stage advancement
-- Voice AI that answers inbound calls and qualifies leads
-- Review requests that fire on every completed clean
-- All 6 skills pre-configured and connected to your CRM
-- Done-for-you setup
-
-**[Book a demo](https://cyclsales.com)** and see what it looks like when these skills run without you touching anything.
-
----
-
 ## License
 
-MIT — use these however you want. If they help you book a client, that's all we need.
+MIT. See [LICENSE](LICENSE). Use these however you want. If they help you book a client, that's all we need.
 
 ---
 
-Built by [Miron Briley](https://cyclsales.com) at CyclSales.
+Built by Miron Briley at [RankGrid](https://rankgrid.ai). RankGrid builds lead websites that rank and gets home service businesses found on Google and AI search. Want to see where your site stands? Get a [free SEO audit](https://audit.rankgrid.ai).
