@@ -50,9 +50,12 @@ Review Engine → 5-star review + Nextdoor post + referral ask
 git clone https://github.com/miron-tech/residential-cleaner-claude-skills.git
 ```
 
+The tools install as real Claude Code skills in `.claude/skills/`. Start Claude Code in the folder and type `/` to see them (`/lead-recon` and the rest), or just ask in plain English and Claude picks the right one.
+
+
 ### Step 2: Copy skills into your project
 ```bash
-cp -r residential-cleaner-claude-skills/.claudeskills your-project/.claudeskills
+cp -r residential-cleaner-claude-skills/.claude your-project/
 cp residential-cleaner-claude-skills/CLAUDE.md your-project/CLAUDE.md
 ```
 
