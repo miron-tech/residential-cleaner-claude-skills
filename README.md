@@ -1,6 +1,6 @@
 # 5 AI Skills That Run Your Residential Cleaning Sales Operation
 
-Built by [RankGrid](https://rankgrid.ai), a local SEO agency for contractors and home service businesses.
+Built by [RankGrid](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-readme), a local SEO agency for contractors and home service businesses.
 
 These aren't templates. They're AI skills that plug into Claude Code and do real work — research leads in 60 seconds, build 3-tier quotes with recurring pricing, coach your follow-up, rank your pipeline, and automate review collection across Google and Nextdoor.
 
@@ -104,7 +104,7 @@ Get your API key at [perplexity.ai/settings/api](https://www.perplexity.ai/setti
 ```
 Get your API key at [firecrawl.dev](https://www.firecrawl.dev/)
 
-Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-readme
 
 ### Step 4: Start using
 Open Claude Code in your project folder. The skills are ready — just tell Claude what you need.
@@ -177,4 +177,4 @@ MIT. See [LICENSE](LICENSE). Use these however you want. If they help you book a
 
 ---
 
-Built by Miron Briley at [RankGrid](https://rankgrid.ai). RankGrid builds lead websites that rank and gets home service businesses found on Google and AI search. Want to see where your site stands? Get a [free SEO audit](https://audit.rankgrid.ai).
+Built by Miron Briley at [RankGrid](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-readme). RankGrid builds lead websites that rank and gets home service businesses found on Google and AI search. Want to see where your site stands? Get a [free SEO audit](https://audit.rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-readme).

@@ -82,4 +82,4 @@ At 5 leads/day and 3 completed cleans/day: **2+ hours back every day.**
 - Nextdoor strategy is separate from Google reviews — both matter
 
 ## Built by RankGrid
-Built by [RankGrid](https://rankgrid.ai), a local SEO agency for contractors and home service businesses. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+Built by [RankGrid](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-claude-md), a local SEO agency for contractors and home service businesses. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-claude-md

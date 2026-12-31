@@ -386,7 +386,7 @@ Deliver coaching as:
 
 ## WITH A CRM
 
-This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+This skill works standalone. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-sales-coach
 
 ---
 
