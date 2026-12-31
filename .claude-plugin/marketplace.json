@@ -1,0 +1,16 @@
+{
+  "name": "rankgrid-cleaner",
+  "description": "RankGrid's free Claude Code skills: cleaner pack.",
+  "owner": {
+    "name": "RankGrid",
+    "url": "https://rankgrid.ai"
+  },
+  "plugins": [
+    {
+      "name": "cleaner",
+      "source": "./",
+      "description": "Claude Code skills for residential cleaning companies: lead research, quotes that win, sales coaching, job stacking, and review generation.",
+      "category": "business"
+    }
+  ]
+}

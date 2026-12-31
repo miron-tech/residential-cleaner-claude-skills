@@ -45,69 +45,77 @@ Review Engine → 5-star review + Nextdoor post + referral ask
 
 ## Setup
 
-### Step 1: Clone the repo
+### Step 1: Install Claude Code
+
+macOS, Linux, or WSL:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+Windows PowerShell:
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+Claude Code needs a paid Claude plan (Pro, Max, Team, or Enterprise) or an Anthropic API key. The free Claude plan does not include it. Other install options are in the [official setup guide](https://code.claude.com/docs/en/setup).
+
+### Step 2: Install the skills
+
+Make a folder to work from and start Claude Code inside it.
+
+```bash
+mkdir -p ~/Documents/my-cleaning-business
+cd ~/Documents/my-cleaning-business
+claude
+```
+
+Inside Claude Code, run these two commands, one at a time:
+
+```
+/plugin marketplace add miron-tech/residential-cleaner-claude-skills
+/plugin install cleaner@rankgrid-cleaner
+```
+
+Restart Claude Code (type `/exit`, then `claude` again). Type `/cleaner` and you'll see every skill: `/cleaner:quote-builder` and the rest. You can also just ask in plain English and Claude picks the right one.
+
+To get new skills and fixes later, run `/plugin marketplace update rankgrid-cleaner`.
+
+**Prefer to copy the files yourself?** Clone the repo and copy the `.claude` folder and `CLAUDE.md` into your working folder:
+
 ```bash
 git clone https://github.com/miron-tech/residential-cleaner-claude-skills.git
+cp -r residential-cleaner-claude-skills/.claude residential-cleaner-claude-skills/CLAUDE.md ~/Documents/my-cleaning-business/
 ```
 
-The tools install as real Claude Code skills in `.claude/skills/`. Start Claude Code in the folder and type `/` to see them (`/lead-recon` and the rest), or just ask in plain English and Claude picks the right one.
+Already have a `CLAUDE.md` there? Paste ours at the bottom of yours instead of overwriting it. Copied skills show up without the `cleaner:` prefix (`/quote-builder`).
 
+### Step 3: Start using it
 
-### Step 2: Copy skills into your project
 ```bash
-cp -r residential-cleaner-claude-skills/.claude your-project/
-cp residential-cleaner-claude-skills/CLAUDE.md your-project/CLAUDE.md
+cd ~/Documents/my-cleaning-business
+claude
 ```
 
-### Step 3: Connect your data sources (recommended)
+Then tell Claude what you need. See [Usage Examples](#usage-examples) below. Use your own addresses and details; the ones in this guide only show the format.
 
-These skills work best when Claude can look up property data and market information on its own. Without these connections, the skills still work — Claude will just ask you to provide the data manually.
+### What you get with no API keys
 
-The fastest way is to add them once for every project with `claude mcp add --scope user` (saved to your user config in `~/.claude.json`). Replace the keys with yours:
+Every skill works with just Claude Code. Local cleaning rates, competitor pricing, and neighborhood info come from built-in web search. Redfin and Zillow block the built-in reader, so home details (sqft, beds, baths) come from you or the customer, or from Firecrawl if you add it. Anything Claude couldn't confirm is marked **(unverified)**.
+
+### Optional upgrades
+
+Two API keys make the data faster and more complete: Perplexity (property research, market rates, competitor analysis) and Firecrawl (sqft, beds/baths, year built, and home value from Redfin and Zillow). The skills use them automatically once they're connected. Add them from your terminal (`--scope user` makes them available in every folder):
 
 ```bash
 claude mcp add --scope user perplexity -e PERPLEXITY_API_KEY=your-key-here -- npx -y @perplexity-ai/mcp-server
 claude mcp add --scope user firecrawl -e FIRECRAWL_API_KEY=your-key-here -- npx -y firecrawl-mcp
 ```
 
-Or, to use them in one project only, put them in a `.mcp.json` file in your project folder (both servers go under the same `mcpServers` block). Restart Claude Code after either option, then type `/mcp` to check they're connected.
-
-**Perplexity** — powers property research, market rate lookups, and competitor analysis:
-```json
-{
-  "mcpServers": {
-    "perplexity": {
-      "command": "npx",
-      "args": ["-y", "@perplexity-ai/mcp-server"],
-      "env": {
-        "PERPLEXITY_API_KEY": "your-key-here"
-      }
-    }
-  }
-}
-```
-Get your API key at [perplexity.ai/settings/api](https://www.perplexity.ai/settings/api)
-
-**Firecrawl** — pulls property details from Redfin and Zillow (sqft, beds/baths, year built, home value):
-```json
-{
-  "mcpServers": {
-    "firecrawl": {
-      "command": "npx",
-      "args": ["-y", "firecrawl-mcp"],
-      "env": {
-        "FIRECRAWL_API_KEY": "your-key-here"
-      }
-    }
-  }
-}
-```
-Get your API key at [firecrawl.dev](https://www.firecrawl.dev/)
+Get keys at [perplexity.ai/settings/api](https://www.perplexity.ai/settings/api) (prepaid credits, about $5 to start) and [firecrawl.dev](https://www.firecrawl.dev/) (free tier). Restart Claude Code, then type `/mcp` to check they're connected. You need [Node.js](https://nodejs.org/) installed for `npx`.
 
 Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=cleaner-readme
-
-### Step 4: Start using
-Open Claude Code in your project folder. The skills are ready — just tell Claude what you need.
 
 ---
 
